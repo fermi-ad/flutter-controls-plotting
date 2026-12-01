@@ -39,14 +39,26 @@ dependencies:
   flutter_controls_auth:
     git:
         url: https://github.com/fermi-ad/flutter-controls-auth.git
-        ref: main
+    version: ^0.8.0
 
   # Fermilab core utilities
   flutter_controls_core:
-    # path: ../flutter-controls-core
+    #path: ../flutter-controls-core
     git:
        url: https://github.com/fermi-ad/flutter-controls-core.git
        ref: main
+
+  flutter_gql_acsys:
+    #path: ../flutter-gql-acsys
+    git:
+        url: https://github.com/fermi-ad/flutter-gql-acsys.git
+        ref: graphql-flutter-refactor
+
+  dart_gql_acsys:
+    #path: ../dart-gql-acsys
+    git:
+        url: https://github.com/fermi-ad/dart-gql-acsys.git
+        ref: graphql-flutter-refactor
 
   fl_chart: ^1.0.0
 
