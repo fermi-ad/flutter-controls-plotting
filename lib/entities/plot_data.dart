@@ -1,11 +1,11 @@
 import 'dart:math';
 
-import 'package:flutter_controls_core/flutter_controls_core.dart';
 import 'package:flutter_controls_plotting/entities/plotting_point.dart';
 import 'package:flutter_controls_plotting/entities/channel_setting.dart';
 import 'package:flutter_controls_plotting/entities/flchart_cache.dart';
 import 'package:flutter_controls_plotting/entities/plot_metadata.dart';
 import 'package:flutter_controls_plotting/service/plot_daq_service.dart';
+import 'package:dart_gql_acsys/dart_gql_acsys.dart';
 
 // PlotPoint consists of 3 doubles each are 8 bytes.
 const int _plotPointsByteSize = 3 * 8;

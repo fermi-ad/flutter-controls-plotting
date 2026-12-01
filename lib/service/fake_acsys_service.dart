@@ -1,5 +1,5 @@
-import 'package:flutter_controls_core/flutter_controls_core.dart';
 import 'package:flutter_controls_plotting/service/plot_daq_service.dart';
+import 'package:dart_gql_acsys/dart_gql_acsys.dart';
 
 class FakeACSysService implements ACSysServiceAPI {
   int startPlotCount = 0;
@@ -7,23 +7,7 @@ class FakeACSysService implements ACSysServiceAPI {
   int? startPlotnAcquistions;
 
   @override
-  Future<List<DeviceInfo>> getDeviceInfo(List<String> devices) =>
-      throw UnimplementedError();
-
-  @override
-  Stream<AnalogAlarmStatus> monitorAnalogAlarmProperty(List<String> drfs) =>
-      throw UnimplementedError();
-
-  @override
   Stream<Reading> monitorDevices(List<String> drfs) =>
-      throw UnimplementedError();
-
-  @override
-  Stream<DigitalStatus> monitorDigitalStatusDevices(List<String> devices) =>
-      throw UnimplementedError();
-
-  @override
-  Stream<Reading> monitorSettingProperty(List<String> drfs) =>
       throw UnimplementedError();
 
   @override
@@ -105,49 +89,6 @@ class FakeACSysService implements ACSysServiceAPI {
     required String forDRF,
     required DeviceValue newSetting,
   }) => throw UnimplementedError();
-
-  @override
-  Future<List<PlotConfigurationListing>> listPlotConfigurations() {
-    // N/A for plotting lib
-    throw UnimplementedError();
-  }
-
-  @override
-  Future<void> removePlotConfiguration({
-    required PlotConfigId configurationId,
-  }) {
-    // N/A for plotting lib
-    throw UnimplementedError();
-  }
-
-  @override
-  Future<PlotConfigurationSnapshot> retrieveLastUserConfiguration() {
-    throw UnimplementedError();
-  }
-
-  @override
-  Future<PlotConfigurationSnapshot> retrievePlotConfiguration({
-    required PlotConfigId configurationId,
-  }) {
-    // N/A for plotting lib
-    throw UnimplementedError();
-  }
-
-  @override
-  Future<PlotConfigurationSnapshot> savePlotConfiguration({
-    required PlotConfigurationSnapshot snapshot,
-  }) {
-    // N/A for plotting lib
-    throw UnimplementedError();
-  }
-
-  @override
-  Future<void> saveUserConfiguration({
-    required PlotConfigurationSnapshot snapshot,
-    String? user,
-  }) {
-    throw UnimplementedError();
-  }
 
   @override
   Future<List<Reading>> readDevices(List<String> devices) {

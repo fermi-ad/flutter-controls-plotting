@@ -6,7 +6,6 @@ import 'dart:math';
 
 import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_controls_core/flutter_controls_core.dart';
 import 'package:flutter_controls_plotting/entities/channel_setting.dart';
 import 'package:flutter_controls_plotting/entities/plot_data.dart';
 import 'package:flutter_controls_plotting/entities/plotting_fl_spot.dart';
@@ -15,6 +14,7 @@ import 'package:flutter_controls_plotting/widgets/plot_channel_title.dart';
 import 'package:flutter_controls_plotting/widgets/plot_widget.dart';
 import 'package:flutter_controls_plotting/widgets/plot_y_axis_label_widget.dart';
 import 'package:graphic/graphic.dart';
+import 'package:dart_gql_acsys/dart_gql_acsys.dart';
 
 part 'flcharts_plot_widget_adapter.dart';
 part 'graphic_plot_widget_adapter.dart';

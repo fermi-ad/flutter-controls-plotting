@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
-import 'package:flutter_controls_core/flutter_controls_core.dart';
+import 'package:flutter_gql_acsys/flutter_gql_acsys.dart';
 
 abstract class PlotDAQService {
   Stream<PlotReply> retrievePlot(
@@ -84,9 +84,9 @@ class StandardPlotDAQ implements PlotDAQService {
         windowSize: plotArgs.windowSize,
         updateRate: updateDelay,
         triggerEvent: triggerEvent,
-        sampleOnEvent: sampleOnEvent,
+        //sampleOnEvent: sampleOnEvent, //why was this removed?
         nAcquisitions: nAcquisitions == 0 ? null : nAcquisitions,
-        chXAxis: chXAxis,
+        //chXAxis: chXAxis, //why was this removed?
       );
     }
   }
@@ -192,7 +192,10 @@ class StandardPlotDAQ implements PlotDAQService {
       int eventDuration = 0;
 
       // Calculate event if appliable
-      if (triggerEvent != null && (triggerEvent == plotEvent00 || triggerEvent == plotEvent10 || triggerEvent == plotEvent20)) {
+      if (triggerEvent != null &&
+          (triggerEvent == plotEvent00 ||
+              triggerEvent == plotEvent10 ||
+              triggerEvent == plotEvent20)) {
         eventAcquisitionCount = 0;
 
         // Points per second.
